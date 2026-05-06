@@ -1,0 +1,34 @@
+.tone-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.tone-chip {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.tone-chip:hover {
+  border-color: var(--border-hover);
+  color: var(--text-primary);
+}
+
+.tone-chip.active {
+  background: var(--accent-dim);
+  border-color: rgba(124,106,255,0.4);
+  color: var(--accent-2);
+}
+
+.tone-emoji { font-size: 13px; }

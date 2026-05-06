@@ -1,0 +1,74 @@
+.options-panel { display: flex; flex-direction: column; gap: 12px; }
+
+.opt-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+
+.opt-label { font-size: 13px; color: var(--text-secondary); font-weight: 500; }
+
+.opt-select {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--text-primary);
+  outline: none;
+  cursor: pointer;
+}
+.opt-select:focus { border-color: var(--accent); }
+
+.length-btns { display: flex; gap: 5px; }
+
+.length-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6px 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.15s;
+  gap: 1px;
+}
+.length-btn.active { background: var(--accent-dim); border-color: rgba(124,106,255,0.4); color: var(--accent-2); }
+.length-desc { font-size: 10px; font-weight: 400; color: inherit; opacity: 0.7; }
+
+.opt-toggles { display: flex; gap: 1.5rem; }
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.toggle {
+  width: 36px;
+  height: 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.toggle.on { background: var(--accent); border-color: var(--accent); }
+
+.toggle-thumb {
+  width: 14px; height: 14px;
+  background: var(--text-muted);
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: all 0.2s;
+}
+.toggle.on .toggle-thumb {
+  left: 18px;
+  background: white;
+}

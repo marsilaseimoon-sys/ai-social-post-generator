@@ -1,0 +1,50 @@
+.scheduler-page { max-width: 100%; }
+.page-hero { text-align: center; padding: 2rem 0 1.5rem; }
+.hero-badge { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; background: var(--accent-dim); border: 1px solid rgba(124,106,255,0.25); border-radius: 20px; font-size: 11px; font-weight: 600; color: var(--accent-2); letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 0.75rem; }
+.hero-title { font-family: var(--font-display); font-size: clamp(22px,4vw,34px); font-weight: 800; color: var(--text-primary); letter-spacing: -0.5px; margin-bottom: 0.4rem; }
+.hero-sub { font-size: 14px; color: var(--text-secondary); }
+.sched-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: start; }
+@media(max-width:700px){ .sched-layout { grid-template-columns:1fr; } }
+.calendar-wrap { background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.25rem; }
+.cal-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+.cal-nav { background: none; border: 1px solid var(--border); border-radius: var(--radius-sm); width: 32px; height: 32px; font-size: 18px; color: var(--text-secondary); cursor: pointer; transition: all 0.15s; }
+.cal-nav:hover { color: var(--text-primary); border-color: var(--border-hover); }
+.cal-title { font-family: var(--font-display); font-size: 16px; font-weight: 700; color: var(--text-primary); }
+.cal-grid { display: grid; grid-template-columns: repeat(7,1fr); gap: 3px; }
+.cal-day-name { text-align: center; font-size: 11px; font-weight: 600; color: var(--text-muted); padding: 6px 0; text-transform: uppercase; }
+.cal-cell { aspect-ratio: 1; border-radius: var(--radius-sm); display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: pointer; transition: all 0.15s; position: relative; gap: 2px; }
+.cal-cell:not(.empty):hover { background: var(--bg-hover); }
+.cal-cell.today .cal-num { background: var(--accent); color: white; border-radius: 50%; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; }
+.cal-cell.selected { background: var(--accent-dim); border: 1px solid rgba(124,106,255,0.3); }
+.cal-num { font-size: 13px; color: var(--text-secondary); }
+.cal-cell.has-posts .cal-num { color: var(--text-primary); font-weight: 600; }
+.cal-dots { display: flex; gap: 2px; }
+.cal-dot { width: 5px; height: 5px; border-radius: 50%; }
+.day-panel { background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.25rem; min-height: 400px; }
+.day-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+.day-title { font-family: var(--font-display); font-size: 16px; font-weight: 700; color: var(--text-primary); }
+.add-post-btn { padding: 7px 14px; background: var(--accent); border: none; border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 13px; font-weight: 600; color: white; cursor: pointer; transition: all 0.15s; }
+.add-post-btn:hover { background: #6a58e0; }
+.sched-form { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 1rem; margin-bottom: 1rem; display: flex; flex-direction: column; gap: 10px; }
+.form-row-inline { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.form-field { display: flex; flex-direction: column; gap: 5px; }
+.form-field label { font-size: 11px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; }
+.form-field input, .form-field select { background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 7px 10px; font-family: var(--font-body); font-size: 13px; color: var(--text-primary); outline: none; }
+.form-field input:focus, .form-field select:focus { border-color: var(--accent); }
+.form-actions { display: flex; gap: 8px; }
+.confirm-btn { flex: 1; padding: 8px; background: var(--accent); border: none; border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 13px; font-weight: 600; color: white; cursor: pointer; }
+.cancel-btn { padding: 8px 14px; background: transparent; border: 1px solid var(--border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 13px; color: var(--text-secondary); cursor: pointer; }
+.empty-day { font-size: 13px; color: var(--text-muted); text-align: center; padding: 2rem 0; }
+.sched-list { display: flex; flex-direction: column; gap: 8px; }
+.sched-item { display: flex; align-items: center; gap: 12px; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 10px 12px; }
+.sched-time { font-size: 13px; font-weight: 700; color: var(--accent-2); min-width: 48px; }
+.sched-content { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.sched-platform { font-size: 11px; font-weight: 700; }
+.sched-topic { font-size: 13px; color: var(--text-primary); }
+.sched-note { font-size: 11px; color: var(--text-muted); }
+.del-btn { background: none; border: none; color: var(--text-muted); font-size: 14px; cursor: pointer; padding: 4px; border-radius: 4px; transition: all 0.15s; }
+.del-btn:hover { color: #f87171; background: rgba(239,68,68,0.1); }
+.empty-state { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 300px; gap: 0.75rem; }
+.page-header { margin-bottom: 2rem; }
+.page-header h1 { font-family: var(--font-display); font-size: 28px; font-weight: 800; color: var(--text-primary); letter-spacing: -0.5px; margin-bottom: 4px; }
+.page-header p { font-size: 14px; color: var(--text-secondary); }
